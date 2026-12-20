@@ -1,4 +1,4 @@
-.TH HL-ZBENCH 3 "December 2026" "H 0.2.0" "H Library Manual"
+.TH HL-ZBENCH 3 "December 2026" "hl-zbench 0.2.0" "H Library Manual"
 .SH NAME
 hl-zbench \- compression and tensor benchmark library and CLI for H
 .SH SYNOPSIS
@@ -8,7 +8,7 @@ hl-zbench \- compression and tensor benchmark library and CLI for H
 .B import "hl_zbench"
 .br
 .B hl-zbench
-[\fB\-\-zip\fR|\fB\-\-tensor\fR] [\fB\-\-vs\fR] [\fB\-\-scaling\fR] [\fB\-T\fR \fIthreads\fR] [\fIfile\fR]
+[\fB\-\-suite\fR \fImode\fR|\fB\-\-zip\fR|\fB\-\-tensor\fR] [\fB\-L\fR \fIlist\fR] [\fB\-T\fR \fIthreads\fR] [\fB\-s\fR \fIMB\fR] [\fB\-i\fR \fIN\fR] [\fB\-\-shape\fR \fIRxC\fR] [\fB\-\-batch\fR \fIM\fR] [\fB\-\-filter\fR \fImode\fR] [\fB\-\-vs\fR] [\fB\-\-scaling\fR] [\fIfile ...\fR]
 .SH DESCRIPTION
 .B hl-zbench
 is a benchmark library and CLI written in H for

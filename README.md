@@ -42,7 +42,7 @@ Manual page: `man 3 hl-zbench` (`man/man3/hl-zbench.3`).
 
 ## Building & Running
 
-Requires `hlc` along with local `../hl-zip` and `../hltensor` checkouts (or synced `hlpkg` dependencies):
+Requires `hlc` along with local `../hl-zip` and `../hllibs/hltensor` checkouts (or synced `hlpkg` dependencies). Note that `h.toml` currently declares `hltensor = "../hltensor"`:
 
 ```sh
 make build

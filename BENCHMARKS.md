@@ -9,6 +9,7 @@ All measurements on this page were recorded with `hl-zbench` (`0.2.0`) compiled 
 - **Compiler:** `hlc 0.3.3` (`-O3 --cpu x86-64-v3`)
 - **External CLI comparison tools (`--vs`):** `zstd v1.6.0`, `lz4 v1.11.1`, `gzip 1.15`, `bzip2 1.0.8`, `xz` (`XZ Utils`)
 - **Test suite:** `make test` -> `2 passed, 0 failed (31 checks)`
+- **Timing loop:** `1` warmup before each timed kernel (round-trip verified for `run_bench`, `HLT1`, and `plane+hlz`; accuracy compared via `compare_f32_tensors` for quantized kernels), default `-i 1` minimum timed iterations (`run_bench`: `>= 150 ms` or `64` comp / `128` dec cap; `HLT1`/`plane+hlz`: `>= 120 ms` or `32` comp / `64` dec cap; `GEMV`/`GEMM`: `>= 80 ms` or `32`/`64` cap; cold-DRAM sweep: `1` warmup pass, `min_passes = 2`, then `>= 150 ms` or `16` pass cap). External `--vs` CLI tools run once with no warmup.
 
 ---
 

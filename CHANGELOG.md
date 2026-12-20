@@ -9,6 +9,7 @@
 - Defaulted `x86_64` Makefile builds to `HLC_CPU=x86-64-v3`, added `--suite <zip|tensor|all>`, `--tensor`, `--zip`, `--shape <RxC>`, `--batch <M>`, external `lz4` detection in `--vs`, and `-T`-threaded `.safetensors` checkpoint benchmarking (`inspect`, `pack-st`, `unpack-st`, `eval-st`) via `PlanePool`/`QuantPool` when passing `.safetensors` files.
 - Streamlined [README.md](README.md) into a static overview linking to [BENCHMARKS.md](BENCHMARKS.md) and [CHANGELOG.md](CHANGELOG.md), and moved full recorded results into [BENCHMARKS.md](BENCHMARKS.md).
 - Added unit tests in [tests/zbench_test.hln](tests/zbench_test.hln) covering tensor corpora, `HLT1` (`BF16` `1T`/`MT`, `FP16`, `FP32`), `plane+hlz` round-trips, `run_quant_matrix_suite`, and `run_dram_gemv_suite`.
+- Set package and library version to `0.2.0` in [h.toml](h.toml) and [src/lib.hln](src/lib.hln) (untagged; latest tag is `v0.1.0`), and aligned the [man/man3/hl-zbench.3](man/man3/hl-zbench.3) header and synopsis with `hl-zbench 0.2.0` and the CLI options in [src/main.hln](src/main.hln).
 
 ### Verification & Recorded Suite Summary
 See [BENCHMARKS.md](BENCHMARKS.md) for complete tables across `hl-zbench --zip`, `hl-zbench --tensor` (`4096x4096`, `14336x4096`, `28672x8192`), and `.safetensors` shard tests (`AMD Ryzen 9 7950X`, `hlc 0.3.3 -O3 --cpu x86-64-v3`, `make test`: `2 passed, 0 failed (31 checks)`):

@@ -1,6 +1,6 @@
 # hl-zbench
 
-[![License: MIT-CMU](https://img.shields.io/badge/License-MIT--CMU-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Benchmark library and CLI tool in **H** for [hl-zip](https://github.com/hlangdev/hl-zip) (`hlz`) and [hltensor](https://github.com/hlangdev/hllibs/tree/main/hltensor).
 
@@ -65,4 +65,4 @@ hl-zbench path/to/model.safetensors                  # inspect, pack/unpack HLT1
 
 ## License
 
-MIT-CMU License. See [LICENSE](LICENSE).
+MIT License. See [LICENSE](LICENSE).

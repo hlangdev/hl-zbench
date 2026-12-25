@@ -2,13 +2,13 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Benchmark library and CLI tool in **H** for [hl-zip](https://github.com/hlangdev/hl-zip) (`hlz`) and [hltensor](https://github.com/hlangdev/hllibs/tree/main/hltensor).
+Benchmark library and CLI tool in **H** for [`hl_zip`](https://github.com/hlangdev/hllibs/tree/main/hl_zip) (`hlz`) and [`hltensor`](https://github.com/hlangdev/hllibs/tree/main/hltensor).
 
 `hl-zbench` provides deterministic compression and tensor corpus generators, adaptive multi-iteration timing with `memcmp` round-trip verification, quantization and matrix benchmarks (`FP32`, `Q8_0`, `Q8_K`, `Q8_K_REP`, `Q4_0`, `Q4_K`, `Q4_K_REP`), L3-cached and cold-DRAM sweeps, worker-thread scaling sweeps (`--scaling`), `.safetensors` checkpoint checks, and side-by-side external CLI comparisons (`--vs` against installed `zstd`, `lz4`, `gzip`, `bzip2`, and `xz`).
 
 ## Installation
 
-Requires the [H toolchain](https://github.com/hlangdev/h-lang) (`hlc` and `hlpkg`). Depends on `hl-zip` (`hl_zip`) and `hltensor`.
+Requires the [H toolchain](https://github.com/hlangdev/h-lang) (`hlc` and `hlpkg`). Depends on `hl_zip` and `hltensor` from [`hllibs`](https://github.com/hlangdev/hllibs).
 
 Add `hl-zbench` as a library dependency (module name `hl_zbench` in H imports):
 
@@ -42,7 +42,7 @@ Manual page: `man 3 hl-zbench` (`man/man3/hl-zbench.3`).
 
 ## Building & Running
 
-Requires `hlc` along with local `../hl-zip` and `../hllibs/hltensor` checkouts (or synced `hlpkg` dependencies). Note that `h.toml` currently declares `hltensor = "../hltensor"`:
+Requires `hlc` along with local `hl_zip` and `hltensor` checkouts (or synced `hlpkg` dependencies). Note that `h.toml` currently declares `hl_zip = "../hl-zip"` and `hltensor = "../hltensor"`:
 
 ```sh
 make build
